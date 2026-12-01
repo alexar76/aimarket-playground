@@ -187,13 +187,25 @@ def developer_start() -> FileResponse:
     return FileResponse(STATIC / "start.html")
 
 
+_STARTER_FILES = {
+    "catalog.json": STATIC / "starters" / "catalog.json",
+    **{
+        f"{role}-{stack}.zip": STATIC / "starters" / f"{role}-{stack}.zip"
+        for role in ("provider", "consumer")
+        for stack in ("python", "typescript")
+    },
+}
+
+
 @app.get("/starters/{name}", include_in_schema=False)
 def starter_download(name: str) -> FileResponse:
-    if name == "catalog.json":
-        return FileResponse(STATIC / "starters" / name, headers={"Cache-Control": "no-cache"})
-    if name not in {f"{role}-{stack}.zip" for role in ("provider", "consumer") for stack in ("python", "typescript")}:
+    # Resolve only via allowlist — never join raw {name} into a path (CodeQL py/path-injection).
+    path = _STARTER_FILES.get(name)
+    if path is None:
         raise HTTPException(404, "starter not found")
-    return FileResponse(STATIC / "starters" / name, media_type="application/zip", filename=name,
+    if name == "catalog.json":
+        return FileResponse(path, headers={"Cache-Control": "no-cache"})
+    return FileResponse(path, media_type="application/zip", filename=name,
                         headers={"Cache-Control": "no-cache"})
 
 
