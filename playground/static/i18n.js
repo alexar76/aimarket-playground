@@ -15,8 +15,7 @@
       const stored = localStorage.getItem(STORAGE_KEY);
       if (LOCALES.includes(stored)) return stored;
     } catch (_) {}
-    const browser = (navigator.language || "en").toLowerCase();
-    return LOCALES.find((lang) => browser.startsWith(lang)) || "en";
+    return "en";
   }
 
   async function load(lang) {
