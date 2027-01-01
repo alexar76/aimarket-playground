@@ -2,16 +2,16 @@
   "version": 1,
   "sources": {
     "aimarket-agent/LICENSE": "5cc0f26c2644eba9290d80ac2b027afc66f148fee9debf9721ceeeffe29c4d80",
-    "aimarket-agent/README.md": "5bd1954319e6694564c376f798d1b5be01d9628073c3c41ca81d6246a04386ad",
-    "aimarket-agent/aimarket_agent/__init__.py": "7556f2808936d3fa6dfc2eecde9f02ac7fe9953ea85c477e2a3683e921e5dc2f",
+    "aimarket-agent/README.md": "8cfa4c712d865912e5428b9cedf737792edf78d7ff99137a8de8f161ea09b08b",
+    "aimarket-agent/aimarket_agent/__init__.py": "b446e7c73f26e009270804abecbe505a3b6f67c9768dec2bb58c12fea11f2140",
     "aimarket-agent/aimarket_agent/a2a.py": "588c78ad3b74a8285331a97e7c6f2e3db5f046366e30f6b642391239c11e154e",
-    "aimarket-agent/aimarket_agent/agent.py": "b2bead84d1e13f21f2e347dad5087708adbc1ef5c2165e583009c8a9c0a656fd",
-    "aimarket-agent/aimarket_agent/cli.py": "634d91f2c7bfa0371004d8b384b16a7b8624f59f0266a0ae7978d4d1fd3df94b",
+    "aimarket-agent/aimarket_agent/agent.py": "880f70871ec408b48e74b399054211c42c16fe248b08e2731bcbdcb37275cd96",
+    "aimarket-agent/aimarket_agent/cli.py": "b591625f53bce3a4f6b2f74acc7019ec0bc93314111f1f5788daab88ed22ce0d",
     "aimarket-agent/aimarket_agent/mandates.py": "8e0ce8b26d2b46dd857549e9b819172a80150f71941f4a48184bee208657b387",
     "aimarket-agent/aimarket_agent/py.typed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "aimarket-agent/aimarket_agent/receipts.py": "d9ae174c63e4a4372b3afc0719fc8136a987058747838c61a21330623bcb4d97",
     "aimarket-agent/aimarket_agent/topup.py": "87630b6911c0fc15945e5173465a510ab089647e1d3983d49d80a57e6a4abadf",
-    "aimarket-agent/pyproject.toml": "2c810239b3a740cb28e2b1f988631b58acb265b451bcfdc6cfaae47d4ce2941c",
+    "aimarket-agent/pyproject.toml": "7afcc3252d60d1be4b777eda3c581d1b6de2596849c52d509b9d401b9bf9b74e",
     "aimarket-playground/LICENSE": "7f1b1176bebe556b7eef26c4b8bc15fb69746a63457cad07361d4daea5032a35",
     "aimarket-playground/playground/provider_check.py": "103480cb07e5e0cd1c9709b0ba33f8df9c4a8fbda1f8c08c1c97a4baddd1798b",
     "aimarket-playground/playground/provider_http.py": "3d6ffe5f30c94150e4501a548f2b47863711ee06a1e176b833c8bc4e8e719c4b",
@@ -37,8 +37,8 @@
     "aimarket-playground/starters/provider/test-input.json": "d3c3c0ed23c708778901833ec10d346dd1c8e765011d1269037ee71a42fb2e25",
     "aimarket-sdks/LICENSE": "5cc0f26c2644eba9290d80ac2b027afc66f148fee9debf9721ceeeffe29c4d80",
     "aimarket-sdks/typescript/src/errors.ts": "72dd119c8085f15ba05995ec8fefb9b9ea6374b9337a8961f626896464a86a84",
-    "aimarket-sdks/typescript/src/market.ts": "6882a9e2c3aa7be6eb03af2202c1330d0c1ecd50439c534d99c75c70000c5944",
-    "aimarket-sdks/typescript/src/models.ts": "77514e4c999c2d8e42600177ddd632b826582dcaadc03cbc48d0619881c54e45",
+    "aimarket-sdks/typescript/src/market.ts": "b5e0390b44a4600be04b1b18406b5664158447d2f54885e432f63209fbbd50a3",
+    "aimarket-sdks/typescript/src/models.ts": "5061fbd791fef810f662ce9165096201a56c9de41db8218261b48ed41f91941c",
     "create-aimarket-agent/npm/src/cli.mjs": "da20aa160e809d1ff7d0304b401a8159ea153d259902ca836c2996b338794c8f",
     "create-aimarket-agent/npm/src/scaffold.mjs": "bf15cd99144fef2d3b6924858f0d320a0daf8d795c66b4d86e3a7f62e2033126",
     "create-aimarket-agent/npm/templates/base/Dockerfile": "831e19786db1d95194950ffa415c99a6de9722231018a62d13ca74684ab829d1",
@@ -88,8 +88,8 @@
         ".venv/bin/python agent.py"
       ],
       "url": "/starters/provider-python.zip",
-      "sha256": "3113b17a97e52ad532f34d6e7cb2272ee3423359f47cbb924c00378ec37078ce",
-      "bytes": 37745,
+      "sha256": "1207601187a1fcd0aa8476f6ff731d5f3b89231ea83d3a3a11f0b1d89a837588",
+      "bytes": 37751,
       "files": [
         ".dockerignore",
         ".env.example",
@@ -131,8 +131,8 @@
         "npm start"
       ],
       "url": "/starters/provider-typescript.zip",
-      "sha256": "00c9534d5cd66922d908ceccb769722eff9f20475c9f6bc6b91861f31ebca6e3",
-      "bytes": 45320,
+      "sha256": "4034178af6a05d920447aa4cce5a81307c7482b8a30ecb2dc11509de0dcbe7ec",
+      "bytes": 45326,
       "files": [
         ".dockerignore",
         ".env.example",
@@ -177,8 +177,8 @@
         ".venv/bin/python client.py --invoke --budget 0.01"
       ],
       "url": "/starters/consumer-python.zip",
-      "sha256": "6c124340c97d167879a7cf6befc359e90eac25fd2db4737f20b6d67245a4d214",
-      "bytes": 59644,
+      "sha256": "772b542eb2dd62f9b22c7a8c35dc65490ef8ceedbfa3b132228a0afbadadd6e7",
+      "bytes": 60456,
       "files": [
         ".github/workflows/onboarding.yml",
         ".gitignore",
@@ -214,8 +214,8 @@
         "npm run invoke"
       ],
       "url": "/starters/consumer-typescript.zip",
-      "sha256": "4d21737f28b75d99a42120c2fb5068b6519d60f5442c1490d308ed4a184f2774",
-      "bytes": 22753,
+      "sha256": "fbdb1267e148e7e34c650a13e8679b3b254d8aaa690da54c7f252cec46d8817d",
+      "bytes": 25250,
       "files": [
         ".github/workflows/onboarding.yml",
         ".gitignore",
